@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="mn">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -419,8 +419,8 @@
       <a href="#faq">FAQ</a>
     </nav>
     <div class="lang-toggle" role="group" aria-label="Language / Хэл">
-      <button type="button" id="lang-en" class="active" aria-pressed="true">EN</button>
-      <button type="button" id="lang-mn" aria-pressed="false">MN</button>
+      <button type="button" id="lang-en" aria-pressed="false">EN</button>
+      <button type="button" id="lang-mn" class="active" aria-pressed="true">MN</button>
     </div>
     <a class="btn btn-primary btn-nav" href="https://m.me/61550069063337">Message us</a>
   </div>
@@ -1034,6 +1034,7 @@
   }
   langBtns.en.addEventListener('click', function() { setLang('en'); });
   langBtns.mn.addEventListener('click', function() { setLang('mn'); });
+  setLang('mn');
 </script>
 </body>
 </html>
